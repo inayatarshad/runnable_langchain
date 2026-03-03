@@ -1,0 +1,8 @@
+node_modules/        # dependencies folder
+.env               # secret keys/passwords
+*.log                # log files
+.DS_Store            # Mac system files
+dist/                # build output folder
+__pycache__/         # Python cache
+*.class              # Java compiled files
+venv/
